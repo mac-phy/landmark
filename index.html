@@ -17,7 +17,7 @@
 </head>
 <body>
     <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+   <nav class="navbar navbar-expand-lg fixed-top">
     <div class="container">
 
         <a class="navbar-brand" href="#">
@@ -357,21 +357,34 @@
 
 </section>
      <!-- Packages Section -->
+   <!-- Packages Section -->
     <section id="packages" class="pricing-section py-5">
         <div class="container py-5">
-            <div class="text-center mb-5" data-aos="fade-up">
+            <div class="text-center mb-4" data-aos="fade-up">
                 <h2 class="display-4 fw-bold" style="color: var(--dark-blue);">Choose Your Perfect Package</h2>
                 <p class="lead text-muted">Affordable internet plans for every need</p>
             </div>
-            <div class="row g-4">
-                <!-- 4 Mbps Package -->
+
+            <!-- Location Toggle -->
+            <div class="text-center mb-5" data-aos="fade-up">
+                <div class="btn-group" role="group" aria-label="Select location">
+                    <button type="button" class="btn location-toggle-btn active" data-location="nairobi">
+                        <i class="bi bi-geo-alt-fill me-1"></i>Nairobi
+                    </button>
+                    <button type="button" class="btn location-toggle-btn" data-location="bomet">
+                        <i class="bi bi-geo-alt-fill me-1"></i>Bomet
+                    </button>
+                </div>
+            </div>
+
+            <!-- NAIROBI HOME PACKAGES -->
+            <div class="row g-4 location-packages" data-location-group="nairobi">
+
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="package-card">
                         <div class="speed-badge">4 <small style="font-size: 1.5rem;">Mbps</small></div>
                         <div class="package-name">Student Package</div>
-                        <div class="best-for">
-                            <i class="bi bi-mortarboard-fill me-2"></i>Perfect for Students
-                        </div>
+                        <div class="best-for"><i class="bi bi-mortarboard-fill me-2"></i>Perfect for Students</div>
                         <div class="price-tag">Ksh 1,000</div>
                         <div class="price-period">per month</div>
                         <ul class="list-unstyled">
@@ -380,20 +393,15 @@
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Light streaming</li>
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Email & research</li>
                         </ul>
-                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 4 Mbps package" target="_blank" class="btn btn-success-custom w-100 mt-3">
-                            Subscribe Now
-                        </a>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 4 Mbps Nairobi package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
                     </div>
                 </div>
 
-                <!-- 6 Mbps Package -->
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="150">
                     <div class="package-card">
                         <div class="speed-badge">6 <small style="font-size: 1.5rem;">Mbps</small></div>
-                        <div class="package-name">Basic Home</div>
-                        <div class="best-for">
-                            <i class="bi bi-house-fill me-2"></i>Small Households
-                        </div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-house-fill me-2"></i>Small Households</div>
                         <div class="price-tag">Ksh 1,500</div>
                         <div class="price-period">per month</div>
                         <ul class="list-unstyled">
@@ -402,23 +410,16 @@
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Remote work</li>
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Multiple devices</li>
                         </ul>
-                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 6 Mbps package" target="_blank" class="btn btn-success-custom w-100 mt-3">
-                            Subscribe Now
-                        </a>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 6 Mbps Nairobi package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
                     </div>
                 </div>
 
-                <!-- 8 Mbps Package - Featured -->
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
                     <div class="package-card featured">
-                        <div class="badge bg-warning text-dark mb-3 px-3 py-2">
-                            <i class="bi bi-star-fill me-1"></i>MOST POPULAR
-                        </div>
+                        <div class="badge bg-warning text-dark mb-3 px-3 py-2"><i class="bi bi-star-fill me-1"></i>MOST POPULAR</div>
                         <div class="speed-badge">8 <small style="font-size: 1.5rem;">Mbps</small></div>
-                        <div class="package-name">Family Plus</div>
-                        <div class="best-for">
-                            <i class="bi bi-people-fill me-2"></i>Perfect for Families
-                        </div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-people-fill me-2"></i>Perfect for Families</div>
                         <div class="price-tag">Ksh 2,000</div>
                         <div class="price-period">per month</div>
                         <ul class="list-unstyled">
@@ -427,36 +428,208 @@
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i>Smart home devices</li>
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i>Work from home</li>
                         </ul>
-                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 8 Mbps package" target="_blank" class="btn btn-success-custom w-100 mt-3">
-                            Subscribe Now
-                        </a>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 8 Mbps Nairobi package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
                     </div>
                 </div>
 
-                <!-- 12 Mbps Package -->
-                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="250">
                     <div class="package-card">
-                        <div class="speed-badge">12 <small style="font-size: 1.5rem;">Mbps</small></div>
-                        <div class="package-name">Premium</div>
-                        <div class="best-for">
-                            <i class="bi bi-lightning-fill me-2"></i>Power Users & Businesses
-                        </div>
+                        <div class="speed-badge">10 <small style="font-size: 1.5rem;">Mbps</small></div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-lightning-fill me-2"></i>Bigger Households</div>
+                        <div class="price-tag">Ksh 2,500</div>
+                        <div class="price-period">per month</div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>4K streaming</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Fast downloads</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Multiple devices</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Smooth video calls</li>
+                        </ul>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 10 Mbps Nairobi package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mx-auto" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card">
+                        <div class="speed-badge">15 <small style="font-size: 1.5rem;">Mbps</small></div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-lightning-charge-fill me-2"></i>Power Users</div>
                         <div class="price-tag">Ksh 3,000</div>
                         <div class="price-period">per month</div>
                         <ul class="list-unstyled">
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Ultra-fast speeds</li>
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Large file transfers</li>
                             <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Multiple users</li>
-                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Business operations</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Heavy streaming & gaming</li>
                         </ul>
-                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 12 Mbps package" target="_blank" class="btn btn-success-custom w-100 mt-3">
-                            Subscribe Now
-                        </a>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 15 Mbps Nairobi package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOMET HOME PACKAGES -->
+            <div class="row g-4 location-packages d-none" data-location-group="bomet">
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card">
+                        <div class="speed-badge">5 <small style="font-size: 1.5rem;">Mbps</small></div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-house-fill me-2"></i>Small Households</div>
+                        <div class="price-tag">Ksh 1,500</div>
+                        <div class="price-period">per month</div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>HD video streaming</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Video calls</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Remote work</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Multiple devices</li>
+                        </ul>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 5 Mbps Bomet package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card featured">
+                        <div class="badge bg-warning text-dark mb-3 px-3 py-2"><i class="bi bi-star-fill me-1"></i>MOST POPULAR</div>
+                        <div class="speed-badge">7 <small style="font-size: 1.5rem;">Mbps</small></div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-people-fill me-2"></i>Perfect for Families</div>
+                        <div class="price-tag">Ksh 2,000</div>
+                        <div class="price-period">per month</div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i>4K streaming</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i>Online gaming</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i>Smart home devices</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-warning me-2"></i>Work from home</li>
+                        </ul>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 7 Mbps Bomet package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6 mx-auto" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card">
+                        <div class="speed-badge">10 <small style="font-size: 1.5rem;">Mbps</small></div>
+                        <div class="package-name">Home</div>
+                        <div class="best-for"><i class="bi bi-lightning-fill me-2"></i>Power Users</div>
+                        <div class="price-tag">Ksh 3,000</div>
+                        <div class="price-period">per month</div>
+                        <ul class="list-unstyled">
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Ultra-fast speeds</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Large file transfers</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Multiple devices</li>
+                            <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Heavy streaming & gaming</li>
+                        </ul>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 10 Mbps Bomet package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Business Packages Section (shared: Nairobi & Bomet) -->
+    <section id="business-packages" class="pricing-section py-5" style="background: var(--light-bg, #f8f9fa);">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-4 fw-bold" style="color: var(--dark-blue);">Business Packages</h2>
+                <p class="lead text-muted">Built for offices, shops & organizations — available in Nairobi and Bomet</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <div class="col-12 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card">
+                        <div class="speed-badge">5 <small style="font-size: 1.2rem;">Mbps</small></div>
+                        <div class="package-name">Business</div>
+                        <div class="price-tag">Ksh 2,000</div>
+                        <div class="price-period">per month</div>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 5 Mbps Business package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-delay="150">
+                    <div class="package-card">
+                        <div class="speed-badge">7 <small style="font-size: 1.2rem;">Mbps</small></div>
+                        <div class="package-name">Business</div>
+                        <div class="price-tag">Ksh 2,500</div>
+                        <div class="price-period">per month</div>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 7 Mbps Business package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card featured">
+                        <div class="badge bg-warning text-dark mb-3 px-3 py-2"><i class="bi bi-star-fill me-1"></i>POPULAR</div>
+                        <div class="speed-badge">10 <small style="font-size: 1.2rem;">Mbps</small></div>
+                        <div class="package-name">Business</div>
+                        <div class="price-tag">Ksh 3,100</div>
+                        <div class="price-period">per month</div>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 10 Mbps Business package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-delay="250">
+                    <div class="package-card">
+                        <div class="speed-badge">12 <small style="font-size: 1.2rem;">Mbps</small></div>
+                        <div class="package-name">Business</div>
+                        <div class="price-tag">Ksh 4,150</div>
+                        <div class="price-period">per month</div>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 12 Mbps Business package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 col-lg-2-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="package-card">
+                        <div class="speed-badge">20 <small style="font-size: 1.2rem;">Mbps</small></div>
+                        <div class="package-name">Business</div>
+                        <div class="price-tag">Ksh 5,000</div>
+                        <div class="price-period">per month</div>
+                        <a href="https://wa.me/254719465540?text=Hi, I'm interested in the 20 Mbps Business package" target="_blank" class="btn btn-success-custom w-100 mt-3">Subscribe Now</a>
                     </div>
                 </div>
             </div>
         </div>
     </section>
+
+    <style>
+        .location-toggle-btn {
+            padding: 10px 28px;
+            font-weight: 600;
+            border: 2px solid var(--primary-green, #2e7d32);
+            color: var(--primary-green, #2e7d32);
+            background: transparent;
+            transition: all 0.25s ease;
+        }
+        .location-toggle-btn:first-child {
+            border-radius: 30px 0 0 30px;
+        }
+        .location-toggle-btn:last-child {
+            border-radius: 0 30px 30px 0;
+        }
+        .location-toggle-btn.active {
+            background: var(--primary-green, #2e7d32);
+            color: #fff;
+        }
+        @media (min-width: 992px) {
+            .col-lg-2-4 { flex: 0 0 auto; width: 20%; }
+        }
+    </style>
+
+    <script>
+        document.querySelectorAll('.location-toggle-btn').forEach(function (btn) {
+            btn.addEventListener('click', function () {
+                document.querySelectorAll('.location-toggle-btn').forEach(function (b) { b.classList.remove('active'); });
+                this.classList.add('active');
+
+                var loc = this.getAttribute('data-location');
+                document.querySelectorAll('.location-packages').forEach(function (group) {
+                    if (group.getAttribute('data-location-group') === loc) {
+                        group.classList.remove('d-none');
+                    } else {
+                        group.classList.add('d-none');
+                    }
+                });
+            });
+        });
+    </script>
     <!-- Services Section -->
 <section id="services" class="services-section">
     <div class="container py-5">
