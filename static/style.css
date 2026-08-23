@@ -109,6 +109,21 @@
     }
 
 }
+.hamburger-lines {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 20px;
+}
+
+.hamburger-lines span {
+    display: block;
+    width: 25px;
+    height: 2px;
+    background: var(--dark-blue);
+    border-radius: 2px;
+}
 
 
         /* Hero Section */
